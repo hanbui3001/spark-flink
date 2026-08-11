@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spark-flink-data-engineering-lab"
+version = "0.1.0"
+description = "Neutral data labs for learning PySpark and PyFlink."
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+spark = ["pyspark==4.2.0"]
+flink = ["apache-flink==2.3.0"]
+
+[project.scripts]
+data-lab = "data_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
